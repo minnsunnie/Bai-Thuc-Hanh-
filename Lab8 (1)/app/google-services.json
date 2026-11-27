@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "60028603549",
+    "project_id": "lab8-e4c7a",
+    "storage_bucket": "lab8-e4c7a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60028603549:android:d2186c9717c16006985874",
+        "android_client_info": {
+          "package_name": "com.example.lab8"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60028603549-pfku33310qe7l9sm2bee99u72sdqedm8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDH79g_iGzmAna7csLu2HZZVnmSiejmuEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60028603549-pfku33310qe7l9sm2bee99u72sdqedm8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

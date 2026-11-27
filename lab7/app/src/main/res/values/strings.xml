@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">lab7</string>
+    <string name="title_activity_course_details">CourseDetailsActivity</string>
+    <string name="title_activity_compose_update_course">ComposeUpdateCourse</string>
+</resources>

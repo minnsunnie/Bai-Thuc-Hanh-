@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Water Me!</string>
+    <string name="water">Water %1$s</string>
+    <string name="remind_me">Remind me to water %1$s in…</string>
+
+    <!-- Các mốc thời gian nhắc nhở mới -->
+    <string name="five_seconds">5 seconds</string>
+    <string name="one_minute">1 minute</string>
+    <string name="two_minutes">2 minutes</string>
+    <string name="three_minutes">3 minutes</string>
+
+    <!-- Thông báo -->
+    <string name="time_to_water">Time to water your %1$s</string>
+    <string name="notification_channel_name">Water Reminder</string>
+    <string name="notification_channel_description">Shows notifications whenever it\'s time to water a plant</string>
+    <string name="notification_title">Water me!</string>
+
+    <!-- Chu kỳ tưới -->
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="monthly">Monthly</string>
+
+    <!-- Dữ liệu cây -->
+    <string name="lithop">Lithops</string>
+    <string name="succulent">Succulent</string>
+    <string name="stone_mimicking_succulent">Stone-mimicking succulent</string>
+
+    <string name="carrot">Carrot</string>
+    <string name="root">Root</string>
+    <string name="hardy_root_vegetable">Hardy root vegetable</string>
+
+    <string name="peony">Peony</string>
+    <string name="flower">Flower</string>
+    <string name="spring_blooming_flower">Spring-blooming flower</string>
+
+    <string name="pothos">Pothos</string>
+    <string name="houseplant">Houseplant</string>
+    <string name="indoor_vine">Indoor vine</string>
+
+    <string name="fiddle_leaf_fig">Fiddle leaf fig</string>
+    <string name="broadleaf_evergreen">Broadleaf evergreen</string>
+    <string name="ornamental_fig">Ornamental fig</string>
+
+    <string name="strawberry">Strawberry</string>
+    <string name="fruit">Fruit</string>
+    <string name="delicious_multiple_fruit">Delicious multiple fruit</string>
+</resources>
